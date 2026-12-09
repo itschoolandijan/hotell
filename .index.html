@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="META HOTEL — qulay xonalar, restoran, basseyn va SPA xizmatlari.">
+  <title>META HOTEL | Premium Stay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home"><span>M</span> META HOTEL</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav" id="nav">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#rooms">Xonalar</a>
+      <a href="#luxury">Lux</a>
+      <a href="#restaurant">Restoran</a>
+      <a href="#pool">Basseyn</a>
+      <a href="#fitness">Fitness</a>
+      <a href="#kids">Bolalar</a>
+      <a href="#spa">SPA</a>
+      <a href="#booking">Bron qilish</a>
+    </nav>
+    <div class="header-actions">
+      <button id="currencyBtn" class="icon-btn" title="Valyutani almashtirish">UZS / USD</button>
+      <button id="themeBtn" class="icon-btn" title="Mavzuni almashtirish"><i class="fa-solid fa-moon"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">PREMIUM HOTEL EXPERIENCE</span>
+        <h1>Orzudagi dam olish<br><em>META HOTEL</em> bilan</h1>
+        <p>Qulaylik, hashamat va unutilmas taassurotlar bir manzilda.</p>
+        <div class="hero-buttons">
+          <a href="#rooms" class="btn btn-gold">Xonalarni ko‘rish <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#booking" class="btn btn-outline">Bron qilish</a>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span><i class="fa-solid fa-star"></i> Premium xizmat</span>
+        <span><i class="fa-solid fa-wifi"></i> Bepul Wi-Fi</span>
+        <span><i class="fa-solid fa-utensils"></i> Restoran</span>
+      </div>
+    </section>
+
+    <section class="stats container">
+      <div><strong>120</strong><span>Jami xonalar</span></div>
+      <div><strong>24/7</strong><span>Mehmonlar xizmati</span></div>
+      <div><strong>4.9/5</strong><span>Mehmonlar bahosi</span></div>
+      <div><strong>10+</strong><span>Mehmonxona xizmatlari</span></div>
+    </section>
+
+    <section class="section container" id="rooms">
+      <div class="section-heading">
+        <div><span class="eyebrow">QULAYLIK VA SHINAMLIK</span><h2>Bizning xonalarimiz</h2></div>
+        <p>Har bir mehmon uchun o‘ziga mos qulay xona.</p>
+      </div>
+      <div class="room-grid" id="roomGrid"></div>
+    </section>
+
+    <section class="lux-section" id="luxury">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <div><span class="eyebrow">ALOHIDA IMTIYOZ</span><h2>Luxury xonalar</h2></div>
+          <p>Hashamatli interyer va yuqori darajadagi xizmat.</p>
+        </div>
+        <div class="room-grid" id="luxuryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="restaurant">
+      <div class="section-heading">
+        <div><span class="eyebrow">MAZALI TAOMLAR</span><h2>Restoran va ovqatlanish</h2></div>
+        <p>Har kuni yangi va mazali taomlar.</p>
+      </div>
+      <div class="meal-times">
+        <div><i class="fa-solid fa-sun"></i><b>Nonushta</b><span>07:00 – 10:00</span></div>
+        <div><i class="fa-solid fa-utensils"></i><b>Tushlik</b><span>12:00 – 14:00</span></div>
+        <div><i class="fa-solid fa-moon"></i><b>Kechki ovqat</b><span>18:00 – 21:00</span></div>
+      </div>
+      <div class="food-grid">
+        <article class="food-card"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800" alt="O‘zbek palovi"><div><h3>O‘zbek palovi</h3><p>An’anaviy guruchli taom</p></div></article>
+        <article class="food-card"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=800" alt="Nonushta"><div><h3>Mevali nonushta</h3><p>Yengil va foydali taomlar</p></div></article>
+        <article class="food-card"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800" alt="Shashlik"><div><h3>Shashlik</h3><p>Grilda tayyorlangan taom</p></div></article>
+        <article class="food-card"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800" alt="Manti"><div><h3>Manti</h3><p>Milliy taomlarimizdan</p></div></article>
+        <article class="food-card"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=800" alt="Salat"><div><h3>Yangi salatlar</h3><p>Sabzavotli salatlar</p></div></article>
+        <article class="food-card"><img src="https://images.unsplash.com/photo-1551024506-0 těch?auto=format&fit=crop&w=800" alt="Shirinlik" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800'"><div><h3>Shirinliklar</h3><p>Shirin desertlar va ichimliklar</p></div></article>
+      </div>
+    </section>
+
+    <section class="facility-section" id="pool">
+      <div class="container facility-layout">
+        <div class="facility-text"><span class="eyebrow">DAM OLISH HUDUDI</span><h2>Basseynlar</h2><p>Mehmonlarimiz uchun ochiq va yopiq basseynlar, qulay quyoshda toblanish joylari hamda dam olish hududi.</p><ul><li><i class="fa-solid fa-check"></i> Ochiq basseyn</li><li><i class="fa-solid fa-check"></i> Yopiq basseyn</li><li><i class="fa-solid fa-check"></i> Dam olish maydoni</li></ul></div>
+        <div class="facility-gallery">
+          <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=1000" alt="Ochiq basseyn">
+          <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?w=800" alt="Mehmonxona basseyni">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="Basseyn va mehmonxona">
+        </div>
+      </div>
+    </section>
+
+    <section class="facility-section alt-section" id="fitness">
+      <div class="container facility-layout reverse">
+        <div class="facility-text"><span class="eyebrow">FAOL HAYOT TARZI</span><h2>Fitness markazi</h2><p>Sport bilan shug‘ullanish uchun zamonaviy jihozlar va keng mashg‘ulot maydoni.</p><ul><li><i class="fa-solid fa-check"></i> Zamonaviy trenajyorlar</li><li><i class="fa-solid fa-check"></i> Kardio zonasi</li><li><i class="fa-solid fa-check"></i> Kuch mashqlari zonasi</li></ul></div>
+        <div class="facility-gallery">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1000" alt="Fitness zali">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800" alt="Sport trenajyorlari">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800" alt="Fitness mashg‘uloti">
+        </div>
+      </div>
+    </section>
+
+    <section class="facility-section" id="kids">
+      <div class="container facility-layout">
+        <div class="facility-text"><span class="eyebrow">OILAVIY DAM OLISH</span><h2>Bolalar zonasi</h2><p>Kichik mehmonlarimiz uchun rang-barang, qiziqarli va qulay o‘yin maydonchalari.</p><ul><li><i class="fa-solid fa-check"></i> Ichki o‘yin maydoni</li><li><i class="fa-solid fa-check"></i> Yumshoq o‘yin hududi</li><li><i class="fa-solid fa-check"></i> Oilaviy dam olish joyi</li></ul></div>
+        <div class="facility-gallery">
+          <img src="https://images.unsplash.com/photo-1564429238817-393bd4286b2d?w=1000" alt="Bolalar o‘yin xonasi">
+          <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=800" alt="Bolalar o‘yinchoqlari">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800" alt="Bolalar maydonchasi">
+        </div>
+      </div>
+    </section>
+
+    <section class="facility-section alt-section" id="spa">
+      <div class="container facility-layout reverse">
+        <div class="facility-text"><span class="eyebrow">TINCHLIK VA XOTIRJAMLIK</span><h2>SPA markazi</h2><p>Kundalik shoshqaloqlikdan uzoqlashing va sokin muhitda hordiq chiqaring.</p><ul><li><i class="fa-solid fa-check"></i> Massaj xonalari</li><li><i class="fa-solid fa-check"></i> Sauna</li><li><i class="fa-solid fa-check"></i> Dam olish hududi</li></ul></div>
+        <div class="facility-gallery">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1000" alt="SPA markazi">
+          <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800" alt="SPA massaj xonasi">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800" alt="SPA dam olish">
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow">SIZ UCHUN</span><h2>Qo‘shimcha xizmatlar</h2></div></div>
+        <div class="services-grid">
+          <div><i class="fa-solid fa-wifi"></i><h3>Bepul Wi-Fi</h3><p>Mehmonxona hududida internet.</p></div>
+          <div><i class="fa-solid fa-car"></i><h3>Avtoturargoh</h3><p>Mehmonlar uchun qulay parking.</p></div>
+          <div><i class="fa-solid fa-bell-concierge"></i><h3>24/7 xizmat</h3><p>Kun-u tun mehmonlar xizmati.</p></div>
+          <div><i class="fa-solid fa-shirt"></i><h3>Kir yuvish</h3><p>Kiyimlarni parvarishlash xizmati.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container booking-layout">
+        <div><span class="eyebrow">O‘Z JOYINGIZNI BAND QILING</span><h2>Sayohatingizni bugun boshlang</h2><p>Kerakli xona va sanalarni tanlang. Demo bron so‘rovingizni yuboring.</p></div>
+        <form id="bookingForm" class="booking-form">
+          <label>Ism familiya<input type="text" id="guestName" placeholder="Ismingiz" required></label>
+          <label>Telefon raqam<input type="tel" id="guestPhone" placeholder="+998 90 123 45 67" required></label>
+          <label>Xona turi<select id="roomSelect" required></select></label>
+          <label>Mehmonlar soni<select id="guestCount"><option value="1">1 kishi</option><option value="2">2 kishi</option><option value="3">3 kishi</option><option value="4">4 kishi</option><option value="5">5 kishi</option><option value="6">6 kishi</option></select></label>
+          <label>Kelish sanasi<input type="date" id="checkin" required></label>
+          <label>Ketish sanasi<input type="date" id="checkout" required></label>
+          <div class="price-preview" id="pricePreview">Taxminiy narx: sanalarni tanlang</div>
+          <button type="submit" class="btn btn-gold full-btn">Bron so‘rovini yuborish <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="form-note">Bu demo sayt. So‘rov brauzeringizda saqlanadi, mehmonxonaga avtomatik yuborilmaydi.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div><a class="logo footer-logo" href="#home"><span>M</span> META HOTEL</a><p>Unutilmas dam olish uchun mukammal manzil.</p></div>
+      <div><h3>Bo‘limlar</h3><a href="#rooms">Xonalar</a><a href="#luxury">Luxury</a><a href="#restaurant">Restoran</a><a href="#spa">SPA</a></div>
+      <div><h3>Xizmatlar</h3><a href="#pool">Basseyn</a><a href="#fitness">Fitness</a><a href="#kids">Bolalar zonasi</a><a href="#booking">Bron qilish</a></div>
+      <div><h3>Aloqa</h3><p><i class="fa-solid fa-phone"></i> +998 90 123 45 67</p><p><i class="fa-solid fa-envelope"></i> info@metahotel.uz</p><p><i class="fa-solid fa-location-dot"></i> O‘zbekiston</p></div>
+    </div>
+    <div class="copyright">© 2026 META HOTEL. Barcha huquqlar himoyalangan.</div>
+  </footer>
+
+  <div class="modal" id="roomModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Yopish">&times;</button>
+      <img id="modalImage" src="" alt="Xona rasmi">
+      <div class="modal-info"><span class="eyebrow">META HOTEL</span><h2 id="modalTitle"></h2><p id="modalDescription"></p><p id="modalCapacity"></p><h3 id="modalPrice"></h3><a href="#booking" id="modalBook" class="btn btn-gold">Bron qilish</a></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <button id="topBtn" class="top-btn" aria-label="Yuqoriga"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
